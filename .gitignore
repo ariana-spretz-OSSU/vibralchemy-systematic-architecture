@@ -1,0 +1,5 @@
+﻿*.bak
+*~
+*.zo
+*.dep
+compiled/
