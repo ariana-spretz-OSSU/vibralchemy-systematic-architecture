@@ -5,12 +5,22 @@
 
 ;; Design a function that consumes two images and produces true if the first is larger than the second.
 
-;; Image -> Boolean
-;; produce true if first image is larger than the second image or both images are equal size
+(require 2htdp/image)
+
+;; Image, Image -> Boolean
+;; produce true if first image is larger than the second image or false otherwise
 
 (check-expect (larger-img? (square 50 "solid" "slateblue") (square 40 "solid" "red")) true)
-(check-expect (larger-img? (circle 60 "solid" "darkgreen") (square 80 "solid" "lightmagenta")) false)
-(check-expect (larger-img? (square 50 "solid" "darkgrey") (square 50 "solid" "lightyellow")) true)
+(check-expect (larger-img? (square 60 "solid" "slateblue") (square 70 "solid" "red")) false)
+(check-expect (larger-img? (square 50 "solid" "slateblue") (square 50 "solid" "red")) false)
+(check-expect (larger-img? (circle 60 "solid" "darkgreen") (circle 50 "solid" "magenta")) true)
+(check-expect (larger-img? (circle 60 "solid" "darkgreen") (circle 80 "solid" "magenta")) false)
+(check-expect (larger-img? (circle 60 "solid" "darkgreen") (circle 60 "solid" "magenta")) false)
+(check-expect (larger-img? (rectangle 50 30 "solid" "darkgrey") (rectangle 50 30 "solid" "lightyellow")) false)
+(check-expect (larger-img? (rectangle 60 30 "solid" "darkgrey") (rectangle 50 30 "solid" "lightyellow")) false)
+(check-expect (larger-img? (rectangle 40 30 "solid" "darkgrey") (rectangle 50 30 "solid" "lightyellow")) false)
+(check-expect (larger-img? (rectangle 50 35 "solid" "darkgrey") (rectangle 50 30 "solid" "lightyellow")) false)
+(check-expect (larger-img? (rectangle 50 55 "solid" "darkgrey") (rectangle 50 30 "solid" "lightyellow")) false)
 
 ; (define (larger-img? img) false)
 
@@ -19,5 +29,9 @@
 
 (define (larger-img? img1 img2)
   (and
-    (> (image-width (img1) (image-width(img2)))
-    (> (image-height (img1) (image-height(img2)))))))
+    (> (image-width img1)
+        (image-width img2))
+    (> (image-height img1)
+        (image-height img2))))
+
+
