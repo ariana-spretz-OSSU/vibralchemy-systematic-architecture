@@ -1,5 +1,11 @@
-﻿*.bak
+﻿# DrRacket
+*.bak
 *~
-*.zo
-*.dep
 compiled/
+
+# Java & IntelliJ IDEA
+*.class
+out/
+target/
+.idea/
+*.iml
