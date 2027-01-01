@@ -17,7 +17,7 @@ package lab1;
 */
 
 // to represent a person
-public class Person {
+class Person {
     String name;
     int age;
     String gender;
@@ -44,7 +44,7 @@ Address(String city, String state) {
 }
 }
 
-class ExamplesPerson {
+public class ExamplesPerson {
     Address boston = new Address("Boston", "MA");
     Address warwick = new Address("Warwick", "RI");
     Address nashua = new Address("Nashua", "NH");
