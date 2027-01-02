@@ -1,6 +1,22 @@
 package lab1;
 
 /*
+Exercise 4
+
+Self-Referential Data
+The HtDP book includes the data definition for Ancestor Trees:
+
+;; An Ancestor Tree (AT) is one of
+;; -- 'unknown
+;; -- (make-tree Person AT AT)
+
+;; A Person is defined as above
+Convert this data definition into Java classes and interfaces.
+What options do you have for how to translate this into Java?
+Make examples of ancestor trees that in at least one branch cover at least three generations.
+ */
+
+/*
            VibralchemyEngine
              /           \
           DSPFilter    UIControls

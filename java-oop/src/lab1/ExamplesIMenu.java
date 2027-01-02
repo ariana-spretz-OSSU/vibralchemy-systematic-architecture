@@ -1,6 +1,25 @@
 package lab1;
 
 /*
+Problem 3
+
+A deli menu includes soups, salads, and sandwiches. Every item has a name and a price
+(in cents - so we have whole numbers only).
+
+For each soup and salad we note whether it is vegetarian or not.
+
+Salads also specify the name of any dressing being used.
+
+For a sandwich we note the kind of bread, and two fillings (e.g peanut butter and jelly;
+or ham and cheese). Assume that every sandwich will have two fillings, and ignore extras
+(mayo, mustard, tomatoes, lettuce, etc.)
+
+Define classes to represent each of these kinds of menu items. Think carefully about what type
+each field of each class should be. Do you need to define any interfaces?
+Construct at least two examples each of soups, salads, and sandwiches.
+*/
+
+/*
                                          +----------+
                                          |  IMenu   |
                                          +----------+
